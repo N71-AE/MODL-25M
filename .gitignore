@@ -1,0 +1,26 @@
+# Rust build outputs
+mobile/guardian_rs/target/
+mobile/guardian_rs/Cargo.lock
+
+# Android build outputs, APKs & signing keys
+mobile/android/modl_demo/build/
+mobile/android/modl_demo/build_play_demo/
+*.apk
+*.idsig
+*.keystore
+
+# Local binary model weights & caches
+*.gslm
+*.engram
+*.glora
+*.gtok
+*.gguf
+*.safetensors
+*.pt
+*.pth
+
+# Secrets & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+[package]
+name = "guardian_rs"
+version = "0.2.0"
+edition = "2021"
+description = "Zero-dependency Pure-Rust inference harness and Android JNI runtime for MODL - 25M (.gslm Q8_0/Q4_0 + .engram flash pread + .gtok BPE + FP16 .glora adapters)"
+
+[lib]
+name = "guardian_rs"
+crate-type = ["lib", "staticlib", "cdylib"]
+
+[dependencies]
+# Intentionally ZERO external crate dependencies for deterministic memory and sub-1 MiB Android binaries.
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

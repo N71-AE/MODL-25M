@@ -1,0 +1,5 @@
+build/
+build_play_demo/
+*.apk
+*.apk.idsig
+debug.keystore

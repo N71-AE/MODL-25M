@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="iconBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191F2B"/>
+      <stop offset="100%" stop-color="#0D1016"/>
+    </linearGradient>
+    <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B88920"/>
+      <stop offset="100%" stop-color="#F1CB6B"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="192" height="192" rx="40" fill="url(#iconBg)"/>
+  <rect x="6" y="6" width="180" height="180" rx="36" fill="none" stroke="#8A6814" stroke-width="3"/>
+  <!-- MODL 4-Pillar Stacked Emblem -->
+  <rect x="44" y="34" width="104" height="18" rx="6" fill="url(#gold1)"/>
+  <rect x="56" y="60" width="92" height="18" rx="6" fill="#C89B2B"/>
+  <rect x="44" y="86" width="104" height="18" rx="6" fill="url(#gold1)"/>
+  <rect x="56" y="112" width="92" height="18" rx="6" fill="#8A6814"/>
+  <text x="96" y="164" text-anchor="middle" fill="#F6E7BE" font-size="26" font-weight="900" letter-spacing="3">MODL</text>
+</svg>

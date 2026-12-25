@@ -1,0 +1,4 @@
+module GuardianShieldFFI {
+    header "guardian_shield.h"
+    export *
+}
